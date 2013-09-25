@@ -19,7 +19,7 @@ We try to keep this Frequently Asked Questions page up-to-date based on feedback
 
     Well, Checkbook is open source, so trying it costs nothing, right?
 
-    Just kidding -- sysadmin time costs money, as do servers, as does testing, as does every aspect of the process.  Until issue #19 is resolved, it's hard for us to give a useful estimate, since every municipality's data import process may be different, either a little bit different or a lot different.  However, cities besides New York are trying out Checkbook right now, and we're in contact with them, so we will update this item as we have more data, hopefully soon (as of 2013-09).
+    Just kidding -- sysadmin time costs money, as do servers, as does testing, as does every aspect of the process.  Until [issue #19](/NYCComptroller/Checkbook/issues/19) is resolved, it's hard for us to give a useful estimate, since every municipality's data import process may be different, either a little bit different or a lot different.  However, cities besides New York are trying out Checkbook right now, and we're in contact with them, so we will update this item as we have more data, hopefully soon (as of 2013-09).
 
 * <a id="hardware-reqs" title="hardware-reqs"></a>**What are the minimum hardware/bandwidth requirements for running Checkbook?**
       
@@ -29,13 +29,13 @@ We try to keep this Frequently Asked Questions page up-to-date based on feedback
       
     >`-Xms7130M -Xmx7130M -XX:+UseConcMarkSweepGC -XX:-UseParNewGC`
 
-    We have filed issue #16 about better documenting server requirements.  When we have a better handle on that, and on bandwidth requirements, we'll update this (as of 2013-09).
+    We have filed [issue #16](/NYCComptroller/Checkbook/issues/16) about better documenting server requirements.  When we have a better handle on that, and on bandwidth requirements, we'll update this (as of 2013-09).
 
 * <a id="data-import" title="data-import"></a>**How is financial data loaded into Checkbook?**
 
     Right now data is loaded via an ETL (extract->transform->load) process, documented in [Creating new Database and running ETL Job](/NYCComptroller/Checkbook/blob/master/documentation/Creating%20new%20Database%20and%20running%20ETL%20Job.docx).
 
-    The Checkbook repository provides some [sample data](/NYCComptroller/Checkbook/tree/master/source/database/ETL/SOURCE_DATA) to load, but note that the load process (the "TL" of "ETL") makes use of certain features of the [Greenplum database](http://gopivotal.com/pivotal-products/data/pivotal-greenplum-database).  Once Checkbook is running, it does not require Greenplum; PostgreSQL will do fine.  It's just the ETL process currently requires Greenplum.  An enhancement ticket has been filed about removing this dependency: issue #19.
+    The Checkbook repository provides some [sample data](/NYCComptroller/Checkbook/tree/master/source/database/ETL/SOURCE_DATA) to load, but note that the load process (the "TL" of "ETL") makes use of certain features of the [Greenplum database](http://gopivotal.com/pivotal-products/data/pivotal-greenplum-database).  Once Checkbook is running, it does not require Greenplum; PostgreSQL will do fine.  It's just the ETL process currently requires Greenplum.  An enhancement ticket has been filed about removing this dependency: [issue #19](/NYCComptroller/Checkbook/issues/19).
 
 * <a id="data-validity" title="data-validity"></a>**Which side, export or import, is responsible for validity-checking and action determination in the ETL process?**
 
