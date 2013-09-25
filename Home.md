@@ -1,1 +1,3 @@
-Welcome to the Checkbook wiki!
+Welcome to the CheckbookNYC project wiki.  Right now, the main thing here is the FAQ, so without further ado:
+
+* [FAQ](faq)
