@@ -2,10 +2,11 @@ We try to keep this Frequently Asked Questions page up-to-date based on feedback
 
 * <a id="ask-questions" title="ask-questions"></a>**What's the best place to ask questions or make suggestions about Checkbook?**
 
-    The two best ways to ask questions about Checkbook are:
+    The best ways to ask questions about Checkbook are:
 
     * [File an issue here](/NYCComptroller/Checkbook/issues/new).  We'll see it and respond (it helps if you mark it with the "question" label).
     * [Post your question in the CheckbookNYC discussion forum](https://groups.google.com/group/checkbooknyc) at Google Groups.  You can also post to the group by email: `checkbooknyc {_AT_} googlegroups.com`.
+    * [Contact REI Systems directly] The company who developed and implemented Checkbook NYC. Email Steve Lancaster at slancaster@reisystems.com or call 571-262-5250.
 
 * <a id="report-bug" title="report-bug"></a>**How do I report a bug in Checkbook?**
 
@@ -56,12 +57,3 @@ We try to keep this Frequently Asked Questions page up-to-date based on feedback
     Checkbook developer Tirupati Reddy of REI Systems answered.  Here is his answer, lightly edited for the FAQ:
 
     Loading to staging tables, performing validation, and processing data to transaction tables (whether to update/insert) is done in the Transform and Load steps.  The source data is not always a full dump: we get the full dump every day only for the referenced elements like Departments, Expenditure Objects, etc, and Pending Contracts.  It is incremental update for all other data like contracts, spending, payroll etc.  Yes, the Insert/Update flags are determined in Process/Load step -- the export source does not provide those.
-
-
-* What's the best place to ask questions or make suggestions about Checkbook?
-
-The two (remove) best ways to ask questions about Checkbook are:
-
->    File an issue here. We'll see it and respond (it helps if you mark it with the "question" label).
->    Post your question in the CheckbookNYC discussion forum at Google Groups. You can also post to the group by email: checkbooknyc {_AT_} googlegroups.com.
- Contact REI Systems directly – the company who developed and implemented Checkbook NYC. Email Steve Lancaster at slancaster@reisystems.com or call 571-262-5250.
