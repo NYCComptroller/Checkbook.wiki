@@ -1,3 +1,3 @@
 We hold approximately weekly real-time meetings about the open source project, by phone.  Right now the meeting attendees include representatives from the NYC Comptroller's Office and REI Systems Inc, the primary developers of CheckbookNYC.  The agendas and notes from those meetings are listed below.
 
-* [2 March 2014](meetings/2014-03-02)
+* [2 March 2014](meetings/2014_03_02)
