@@ -2,7 +2,7 @@ Checkbook project uses different branches for development of different features 
 
 **Branches**
 
-   **Master:**
+***Master:**
 
    This branch contains the initial version of the code for Checkbook.
 
@@ -21,7 +21,7 @@ This branch was used for implementing the social media features of cgi.
 **checkbook_la:**
 
 This branch was created for Los Angeles team to contribute features to checkbook. This not being used right now .
-
+*
 **Future Changes. **
 Changes for social media will be merged into 
 
