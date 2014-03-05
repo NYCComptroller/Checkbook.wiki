@@ -2,9 +2,9 @@ Checkbook project uses different branches for development of different features 
 
 **Branches**
 
-**Master:**
+   **Master:**
 
-This branch contains the initial version of the code for Checkbook.
+   This branch contains the initial version of the code for Checkbook.
 
 **checkbook_nyc:**
 
