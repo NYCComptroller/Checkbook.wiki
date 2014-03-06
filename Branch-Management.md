@@ -10,7 +10,7 @@ Checkbook project uses different branches for development of different features 
 
 **Future Branches**
 
-After EDC branch goes live to production checkbook_sandbox will be merged into checkbook_edc branch.  
+After EDC branch goes live to production the following changes will take place. 
 
 * **master:** checkbook_edc will become new master. After the merge master will always be used for new new development activities
 * **checkbook_edc:** Any new bug fixes will be done on the checkbook_edc branch. 
