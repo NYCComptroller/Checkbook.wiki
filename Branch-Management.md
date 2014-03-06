@@ -22,7 +22,7 @@ Checkbook project uses different branches for development of different features 
 
    This branch was created for Los Angeles team to contribute features to checkbook. This not being used right now .
 
-**After EDC Development Changes pushed to production. **
+* **After EDC Development Changes pushed to production. **
 * checkbook_edc will become new master. After the merge master will always be used for new new development activities
 * Any new bug fixes will be done on the checkbook_edc branch. 
 
