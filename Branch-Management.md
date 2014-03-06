@@ -1,4 +1,4 @@
-Checkbook project uses different branches for development of different features for . Current development activities of all branches.
+Checkbook project uses different branches for development of different features . Current development activities of all branches.
 
 **Current Branches**
 
@@ -22,7 +22,7 @@ Checkbook project uses different branches for development of different features 
 
    This branch was created for Los Angeles team to contribute features to checkbook. This not being used right now .
 
-**Future Changes **
+**Future Changes**
 
 After EDC branch goes live to production checkbook_sandbox will be merged into checkbook_edc branch.
 
