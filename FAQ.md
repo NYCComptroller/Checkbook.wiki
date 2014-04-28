@@ -6,6 +6,7 @@ We try to keep this Frequently Asked Questions page up-to-date based on feedback
 
     * [File an issue here](/NYCComptroller/Checkbook/issues/new).  We'll see it and respond (it helps if you mark it with the "question" label).
     * [Post your question in the CheckbookNYC discussion forum](https://groups.google.com/group/checkbooknyc) at Google Groups.  You can also post to the group by email: `checkbooknyc {_AT_} googlegroups.com`.
+    * See the CheckbookNYC user help forum at [support.mymoneynyc.com/mymoneynyc/products/mymoneynyc_checkbook_20](http://support.mymoneynyc.com/mymoneynyc/products/mymoneynyc_checkbook_20).  (This is what Help->FAQ leads to from the CheckbookNYC.com home page.)
     * Contact REI Systems directly - the company who developed and implemented Checkbook NYC. Email Steve Lancaster at slancaster@reisystems.com or call 571-262-5250.
 
 * <a id="report-bug" title="report-bug"></a>**How do I report a bug in Checkbook?**
