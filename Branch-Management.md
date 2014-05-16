@@ -4,7 +4,9 @@ Checkbook project uses different branches for development of different features 
 
 * **Master:** This branch contains the initial version of the code for Checkbook.  It is *not* currently the main development branch, however.
 * **checkbook_nyc:** This is used for ongoing maintenance and bug fixes to the production code live at [CheckbookNYC.com](http://checkbooknyc.com).
-* **checkbook_edc:** This is used for implementing new development activity, in particular for adding support for other NYC government entities.  
+* **checkbook_edc:** This is used for implementing new development activity, in particular for adding support for other NYC government entities. 
+* **checkbook_edc_maint_fork:** This branch is to merge edc code to maintenance code base. Created a fork of the edc branch to comment out the code for edc changes. This would be simple for developers rather then merging all code changes into checkbook_nyc branch. Once this goes live this will become new master.
+
 * **checkbook_nyc_sandbox:** This branch was used for implementing the social media features by CGI. checkbook_sandbox has been merged into checkbook_edc branch.
 * **checkbook_la:** This branch was created for Los Angeles team to contribute features to checkbook, but is not being used right now.
 
