@@ -15,5 +15,3 @@ We hold approximately weekly real-time meetings about the open source project, b
 * [17 March 2014](Meeting-2014-03-17)
 * [10 March 2014](Meeting-2014-03-10)
 * [3 March 2014](Meeting-2014-03-03)
-
-* [test](test)
