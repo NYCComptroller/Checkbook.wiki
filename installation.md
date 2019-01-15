@@ -58,6 +58,7 @@ brew install php@72
 * Autostart nginx
 
  `sudo cp /usr/local/opt/nginx/*.plist /Library/LaunchDaemons/`
+
  `sudo launchctl load -w /Library/LaunchDaemons/homebrew.mxcl.nginx.plist`
 
 * Install memcached
