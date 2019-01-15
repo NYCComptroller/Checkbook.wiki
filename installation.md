@@ -87,3 +87,24 @@ xdebug.scream=0
 xdebug.show_local_vars=1
 xdebug.idekey=PHPSTORM
 ```
+
+* Set up mysql user
+
+ `mysql -uroot`
+
+```
+CREATE USER 'ckbook'@'localhost' IDENTIFIED BY 'your-password';
+GRANT ALL PRIVILEGES ON * . * TO 'ckbook'@'localhost';
+FLUSH PRIVILEGES;
+```
+
+* (optional) Set up adminer container
+
+ `docker run --name mysql_adminer -d  -p 8182:8080 arm32v6/adminer`
+
+Open http://localhost:8182/ in browser, use these credentials
+```
+docker.for.mac.host.internal
+ckbook
+your-password
+```
