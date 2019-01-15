@@ -1,0 +1,88 @@
+# Local
+## MAC
+
+* Uninstall default OSX apache httpd if you didn't yet
+
+ `sudo launchctl unload -w /System/Library/LaunchDaemons/org.apache.httpd.plist`
+
+* Install nginx
+```
+brew install nginx
+sudo ln -s /usr/local/var/log/nginx /var/log/nginx
+sudo ln -s /usr/local/etc/nginx /etc/nginx
+```
+
+* Add checkbook config
+
+ `vim /etc/nginx/servers/checkbook.conf`
+```
+upstream php{
+    server 127.0.0.1:9000;
+}
+
+server {
+    listen 80;
+    listen [::]:80;
+
+    server_name checkbook.dev;
+
+    root /Users/your-path-to-Checkbook/source/webapp/;
+    index index.php;
+    autoindex on;
+
+    location / {
+        try_files $uri $uri/ /index.php?$args;
+    }
+
+    location ~ \.php$ {
+        include fastcgi_params;
+        try_files      $uri /index.html index.php;
+        fastcgi_index index.php;
+        fastcgi_param  SCRIPT_FILENAME $document_root$fastcgi_script_name;
+        fastcgi_pass php;
+    }
+}
+
+```
+
+* Install php
+```
+brew tap homebrew/homebrew-php
+brew install php@72
+```
+
+* Restart nginx 
+
+ `sudo nginx -s stop && sudo nginx`
+
+* Autostart nginx
+
+ `sudo cp /usr/local/opt/nginx/*.plist /Library/LaunchDaemons/`
+ `sudo launchctl load -w /Library/LaunchDaemons/homebrew.mxcl.nginx.plist`
+
+* Install memcached
+
+```
+brew install memcached
+sudo cp /usr/local/opt/memcached/*.plist /Library/LaunchDaemons
+launchctl load -w /Library/LaunchDaemons/homebrew.mxcl.memcached.plist
+```
+
+* Check if memcached is running
+ 
+ `echo stats | nc 127.0.0.1 11211`
+
+* (optional) Enable xdebug
+
+ `vim /usr/local/etc/php/7.0/conf.d/ext-xdebug.ini`
+```
+[xdebug]
+zend_extension="/usr/local/opt/php70-xdebug/xdebug.so"
+
+xdebug.remote_enable = 1
+xdebug.remote_connect_back=1
+xdebug.remote_port = 9001
+xdebug.scream=0
+xdebug.show_local_vars=1
+xdebug.idekey=PHPSTORM
+```
