@@ -3,4 +3,4 @@ Welcome to the CheckbookNYC project wiki.  Right now, the main thing here is the
 * The [FAQ](faq)
 * [Branch Management](Branch-Management) What the various branches in the Checkbook repository are for.
 * [Meeting Notes](meetings) Notes from real-time meetings about the CheckbookNYC open source project.
-* [Installation](installation)
+* [Local Installation](Local-Installation)
