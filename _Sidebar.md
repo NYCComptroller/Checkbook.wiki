@@ -5,5 +5,5 @@
 * [Meeting Notes](meetings)
 
 ### Documentation
-* [Documentation](Default-Year-Filter-Value)
+* [Default Year Filter Value](Default-Year-Filter-Value)
 * [Facets](Facets)
