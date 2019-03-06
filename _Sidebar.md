@@ -5,5 +5,5 @@
 * [Branch Management](Branch-Management)
 * [Meeting Notes](meetings)
 
-## Documentation
+### Documentation
 * [Facets](Facets)
