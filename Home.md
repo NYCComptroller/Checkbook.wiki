@@ -7,4 +7,5 @@ Welcome to the CheckbookNYC project wiki.  Right now, the main thing here is the
 * [ELK setup](ELK-setup)
 
 ## Documentation
+* [Default Year Filter Value](Default Year Filter Value)
 * [Facets](Facets)
