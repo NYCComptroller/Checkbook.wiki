@@ -3,7 +3,7 @@
 
 * Make sure port `80` is not being used
 
- `sudo lsof -i tcp:80`
+ `sudo lsof -i :80`
 
 * To unload default OSX apache httpd
 
