@@ -7,7 +7,7 @@
 
 * To unload default OSX apache httpd
 
- `sudo launchctl unload -w /System/Library/LaunchDaemons/org.apache.httpd.plist`
+   `sudo launchctl unload -w /System/Library/LaunchDaemons/org.apache.httpd.plist`
 
 * Install nginx
 ```
