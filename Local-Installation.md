@@ -1,116 +1,119 @@
+
 # Local
 ## MAC
 
 * Make sure port `80` is not being used
 
- `sudo lsof -i :80`
+      sudo lsof -i :80
 
 * To unload default OSX apache httpd
 
-   `sudo launchctl unload -w /System/Library/LaunchDaemons/org.apache.httpd.plist`
+      sudo launchctl unload -w /System/Library/LaunchDaemons/org.apache.httpd.plist
 
 * Install nginx
-```
-brew install nginx
-sudo ln -s /usr/local/var/log/nginx /var/log/nginx
-sudo ln -s /usr/local/etc/nginx /etc/nginx
-```
+
+      brew install nginx
+      sudo ln -s /usr/local/var/log/nginx /var/log/nginx
+      sudo ln -s /usr/local/etc/nginx /etc/nginx
 
 * Add checkbook config
-
- `vim /etc/nginx/servers/checkbook.conf`
-```
-upstream php{
-    server 127.0.0.1:9000;
-}
-
-server {
-    listen 80;
-    listen [::]:80;
-
-    server_name checkbook.dev;
-
-    root /Users/your-path-to-Checkbook/source/webapp/;
-    index index.php;
-    autoindex on;
-
-    location / {
-        try_files $uri $uri/ /index.php?$args;
+    `vim /etc/nginx/servers/checkbook.conf`
+  
+    ```
+    upstream php{
+      server 127.0.0.1:9000;
     }
 
-    location ~ \.php$ {
-        include fastcgi_params;
-        try_files      $uri /index.html index.php;
-        fastcgi_index index.php;
-        fastcgi_param  SCRIPT_FILENAME $document_root$fastcgi_script_name;
-        fastcgi_pass php;
+    server {
+      listen 80;
+      listen [::]:80;
+
+      server_name checkbook.dev;
+
+      root /Users/your-path-to-Checkbook/source/webapp/;
+      index index.php;
+      autoindex on;
+
+      location / {
+          try_files $uri $uri/ /index.php?$args;
+      }
+
+      location ~ \.php$ {
+          include fastcgi_params;
+          try_files      $uri /index.html index.php;
+          fastcgi_index index.php;
+          fastcgi_param  SCRIPT_FILENAME $document_root$fastcgi_script_name;
+          fastcgi_pass php;
+      }
     }
-}
-
-```
-
+    ```
+    
 * Install php
-```
-brew install php
-```
+
+      brew install php
 
 * Set proper php cli version
-```
-# From "brew" php@7.3
-export PATH="/usr/local/opt/php@7.3/bin:$PATH"
-export PATH="/usr/local/opt/php@7.3/sbin:$PATH"
-```
+
+      # From "brew" php@7.3
+      export PATH="/usr/local/opt/php@7.3/bin:$PATH"
+      export PATH="/usr/local/opt/php@7.3/sbin:$PATH"
+
 
 * Autostart nginx
 
- `sudo cp /usr/local/opt/nginx/*.plist /Library/LaunchDaemons/`
+      sudo cp /usr/local/opt/nginx/*.plist /Library/LaunchDaemons/
+      sudo launchctl load -w /Library/LaunchDaemons/homebrew.mxcl.nginx.plist
 
- `sudo launchctl load -w /Library/LaunchDaemons/homebrew.mxcl.nginx.plist`
+ 
+ * (optional) Test nginx
+
+       wget localhost
+
+
+(it should at least return `500 Internal Server Error`). If you get `Connection refused`, stop and fix your nginx.
 
 * Install memcached
 
-```
-brew install memcached
-sudo cp /usr/local/opt/memcached/*.plist /Library/LaunchDaemons
-launchctl load -w /Library/LaunchDaemons/homebrew.mxcl.memcached.plist
-```
+      brew install memcached
+      sudo cp /usr/local/opt/memcached/*.plist /Library/LaunchDaemons
+      launchctl load -w /Library/LaunchDaemons/homebrew.mxcl.memcached.plist
 
 * Check if memcached is running
  
- `echo stats | nc 127.0.0.1 11211`
+      echo stats | nc 127.0.0.1 11211
 
 * (optional) Enable xdebug
 
- `vim /usr/local/etc/php/7.0/conf.d/ext-xdebug.ini`
-```
-[xdebug]
-zend_extension="/usr/local/opt/php70-xdebug/xdebug.so"
+	` vim /usr/local/etc/php/7.0/conf.d/ext-xdebug.ini`
 
-xdebug.remote_enable = 1
-xdebug.remote_connect_back=1
-xdebug.remote_port = 9001
-xdebug.scream=0
-xdebug.show_local_vars=1
-xdebug.idekey=PHPSTORM
-```
+      [xdebug]
+      zend_extension="/usr/local/opt/php70-xdebug/xdebug.so"
+
+      xdebug.remote_enable = 1
+      xdebug.remote_connect_back=1
+      xdebug.remote_port = 9001
+      xdebug.scream=0
+      xdebug.show_local_vars=1
+      xdebug.idekey=PHPSTORM
 
 * Set up mysql user
 
- `mysql -uroot`
+	`mysql -uroot`
 
-```
-CREATE USER 'ckbook'@'localhost' IDENTIFIED BY 'your-password';
-GRANT ALL PRIVILEGES ON * . * TO 'ckbook'@'localhost';
-FLUSH PRIVILEGES;
-```
+    ```
+    CREATE USER 'ckbook'@'localhost' IDENTIFIED BY 'your-password';
+    GRANT ALL PRIVILEGES ON * . * TO 'ckbook'@'localhost';
+    FLUSH PRIVILEGES;
+    ```
 
 * (optional) Set up adminer container
 
- `docker run --name mysql_adminer -d  -p 8182:8080 arm32v6/adminer`
+  `docker run --name mysql_adminer -d  -p 8182:8080 arm32v6/adminer`
 
-Open http://localhost:8182/ in browser, use these credentials
-```
-docker.for.mac.host.internal
-ckbook
-your-password
-```
+* Open http://localhost:8182/ in browser, use these credentials
+
+    ```
+    docker.for.mac.host.internal
+    ckbook
+    your-password
+    ```
