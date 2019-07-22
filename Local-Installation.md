@@ -82,9 +82,9 @@
  
       echo stats | nc 127.0.0.1 11211
 
-* (optional) Enable xdebug
+* (optional) Install xdebug
 
-	` vim /usr/local/etc/php/7.0/conf.d/ext-xdebug.ini`
+	` pecl install xdebug`
 
       [xdebug]
       zend_extension="/usr/local/opt/php70-xdebug/xdebug.so"
