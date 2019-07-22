@@ -2,7 +2,7 @@
 # Local
 ## MAC
 
-* Make sure port `80` is not being used
+* (optional) If you're setting web server for the first time on your machine, make sure port `80` is not being used
 
       sudo lsof -i :80
 
