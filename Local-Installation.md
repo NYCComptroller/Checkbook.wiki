@@ -43,6 +43,7 @@
           try_files      $uri /index.html index.php;
           fastcgi_index index.php;
           fastcgi_param  SCRIPT_FILENAME $document_root$fastcgi_script_name;
+          # fastcgi_param PHP_VALUE "upload_max_filesize=5M;\n error_reporting=E_ALL;";
           fastcgi_pass php;
       }
     }
