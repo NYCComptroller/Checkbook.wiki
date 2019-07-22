@@ -51,8 +51,14 @@ server {
 
 * Install php
 ```
-brew tap homebrew/homebrew-php
-brew install php@72
+brew install php
+```
+
+* Set proper php cli version
+```
+# From "brew" php@7.3
+export PATH="/usr/local/opt/php@7.3/bin:$PATH"
+export PATH="/usr/local/opt/php@7.3/sbin:$PATH"
 ```
 
 * Restart nginx 
