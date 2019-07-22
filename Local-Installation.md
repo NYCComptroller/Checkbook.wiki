@@ -63,7 +63,7 @@ export PATH="/usr/local/opt/php@7.3/sbin:$PATH"
 
 * Restart nginx 
 
- `sudo nginx -s stop && sudo nginx`
+ `brew services start nginx`
 
 * Autostart nginx
 
