@@ -61,10 +61,6 @@ export PATH="/usr/local/opt/php@7.3/bin:$PATH"
 export PATH="/usr/local/opt/php@7.3/sbin:$PATH"
 ```
 
-* Restart nginx 
-
- `brew services start nginx`
-
 * Autostart nginx
 
  `sudo cp /usr/local/opt/nginx/*.plist /Library/LaunchDaemons/`
