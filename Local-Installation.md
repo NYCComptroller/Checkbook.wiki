@@ -107,7 +107,7 @@
     FLUSH PRIVILEGES;
     ```
 
-* (optional) Set up adminer container
+* (optional) Set up adminer container (MySQL Administration UI)
 
   `docker run --name mysql_adminer -d  -p 8182:8080 arm32v6/adminer`
 
