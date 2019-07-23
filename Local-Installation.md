@@ -92,8 +92,6 @@
 	` pecl install xdebug`
 
       [xdebug]
-      zend_extension="/usr/local/opt/php70-xdebug/xdebug.so"
-
       xdebug.remote_enable = 1
       xdebug.remote_connect_back=1
       xdebug.remote_port = 9001
