@@ -17,8 +17,11 @@
       sudo ln -s /usr/local/etc/nginx /etc/nginx
 
 * Add checkbook config
-    `vim /etc/nginx/servers/checkbook.conf` (make sure you replace `your-path-to-Checkbook` with correct one)
-
+    
+    `vim /etc/nginx/servers/checkbook.conf`
+    
+    **(replace `your-path-to-Checkbook` with correct one)** 
+    
     ```
     upstream php{
       server 127.0.0.1:9000 fail_timeout=0;
@@ -49,7 +52,7 @@
       }
     }
     ```
-    
+
 * Install php
 
       brew install php
@@ -71,8 +74,8 @@
 
        wget localhost
 
-
-(it should at least return `500 Internal Server Error`). If you get `Connection refused`, stop and fix your nginx.
+   (it should at least return `500 Internal Server Error`). If you get `Connection refused`, stop and fix your nginx.
+   Just run `nginx` in console if you can't see anything in logs
 
 * Install memcached
 
