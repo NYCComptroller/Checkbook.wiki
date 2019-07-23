@@ -83,6 +83,10 @@
       sudo cp /usr/local/opt/memcached/*.plist /Library/LaunchDaemons
       launchctl load -w /Library/LaunchDaemons/homebrew.mxcl.memcached.plist
 
+      brew install libmemcached
+      brew install pkg-config
+      pecl install memcached
+
 * Check if memcached is running
  
       echo stats | nc 127.0.0.1 11211
