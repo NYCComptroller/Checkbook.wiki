@@ -122,3 +122,4 @@
     ckbook
     your-password
     ```
+* Make sure you have `/var/log/drupal/drupal.log` and php can write it
