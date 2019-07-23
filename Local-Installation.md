@@ -17,18 +17,18 @@
       sudo ln -s /usr/local/etc/nginx /etc/nginx
 
 * Add checkbook config
-    `vim /etc/nginx/servers/checkbook.conf`
-  
+    `vim /etc/nginx/servers/checkbook.conf` (make sure you replace `your-path-to-Checkbook` with correct one)
+
     ```
     upstream php{
-      server 127.0.0.1:9000;
+      server 127.0.0.1:9000 fail_timeout=0;
     }
 
     server {
       listen 80;
       listen [::]:80;
 
-      server_name checkbook.dev;
+      server_name checkbook.local;
 
       root /Users/your-path-to-Checkbook/source/webapp/;
       index index.php;
@@ -44,6 +44,7 @@
           fastcgi_index index.php;
           fastcgi_param  SCRIPT_FILENAME $document_root$fastcgi_script_name;
           # fastcgi_param PHP_VALUE "upload_max_filesize=5M;\n error_reporting=E_ALL;";
+          fastcgi_read_timeout 606;
           fastcgi_pass php;
       }
     }
