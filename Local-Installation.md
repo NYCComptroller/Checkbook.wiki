@@ -86,6 +86,7 @@
       brew install libmemcached
       brew install pkg-config
       pecl install memcached
+      brew services restart php
 
 * Check if memcached is running
  
