@@ -126,3 +126,18 @@
     your-password
     ```
 * Make sure you have `/var/log/drupal/drupal.log` and php can write it
+
+* Get Third-party Libraries
+  Manually download a few third-party libraries used to render charts & widgets in our website (which cannot be hosted in our GitHub repository).
+
+  ** High charts v4.0.4
+  
+  Download Link: http://code.highcharts.com/zips/Highcharts-4.0.4.zip
+  
+  Folder Location: webapp/sites/all/modules/custom/widget_framework/widget_highcharts/highcharts/4.0.4
+
+  ** High stock v1.2.4
+  
+  Download Link: http://code.highcharts.com/zips/Highstock-1.2.4.zip
+  
+  Folder Location: webapp/sites/all/modules/custom/widget_framework/widget_highcharts/highstock/4.0.4
