@@ -130,14 +130,14 @@
 * Get Third-party Libraries
   Manually download a few third-party libraries used to render charts & widgets in our website (which cannot be hosted in our GitHub repository).
 
-  ** High charts v4.0.4
+  ** High charts v7.1.1
   
-  Download Link: http://code.highcharts.com/zips/Highcharts-4.0.4.zip
+  Download Link: https://code.highcharts.com/zips/Highcharts-7.1.1.zip
   
-  Folder Location: webapp/sites/all/modules/custom/widget_framework/widget_highcharts/highcharts/4.0.4
+  Folder Location: webapp/sites/all/modules/custom/widget_framework/widget_highcharts/highcharts/7.1.1
 
-  ** High stock v1.2.4
+  ** High stock v7.1.1
   
-  Download Link: http://code.highcharts.com/zips/Highstock-1.2.4.zip
+  Download Link: https://code.highcharts.com/zips/Highstock-7.1.1.zip
   
-  Folder Location: webapp/sites/all/modules/custom/widget_framework/widget_highcharts/highstock/4.0.4
+  Folder Location: webapp/sites/all/modules/custom/widget_framework/widget_highcharts/highstock/7.1.1
