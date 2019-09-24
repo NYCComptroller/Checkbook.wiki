@@ -10,6 +10,8 @@
 
       sudo launchctl unload -w /System/Library/LaunchDaemons/org.apache.httpd.plist
 
+* Install brew https://brew.sh/
+
 * Install nginx
 
       brew install nginx
