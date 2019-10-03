@@ -129,9 +129,10 @@
     ```
 * Make sure you have `/var/log/drupal/drupal.log` and php can write it
 
-* For transaction export install `pgcli` library using
+* For transaction export install `postgresql` client.   
+**!! Do not start local server, it is not required for our installation !!**
     ```
-    brew install pgcli
+    brew install postgresql
     ```
 
 * Get Third-party Libraries
