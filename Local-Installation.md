@@ -131,7 +131,7 @@
 
 * For transaction export install `libpq` library using
     ```
-       brew install libpq
+       brew install pqcli
     ```
 
 * Get Third-party Libraries
