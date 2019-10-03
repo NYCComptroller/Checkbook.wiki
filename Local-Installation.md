@@ -129,6 +129,11 @@
     ```
 * Make sure you have `/var/log/drupal/drupal.log` and php can write it
 
+* For transaction export install `libpq` library using
+    ```
+       brew install libpq
+    ```
+
 * Get Third-party Libraries
   Manually download a few third-party libraries used to render charts & widgets in our website (which cannot be hosted in our GitHub repository).
 
