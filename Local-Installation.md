@@ -129,9 +129,9 @@
     ```
 * Make sure you have `/var/log/drupal/drupal.log` and php can write it
 
-* For transaction export install `libpq` library using
+* For transaction export install `pqcli` library using
     ```
-       brew install pqcli
+    brew install pqcli
     ```
 
 * Get Third-party Libraries
