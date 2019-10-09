@@ -149,3 +149,7 @@
   Download Link: https://code.highcharts.com/zips/Highstock-7.1.1.zip
   
   Folder Location: webapp/sites/all/modules/custom/widget_framework/widget_highcharts/highstock/7.1.1
+
+* Install `drush`
+
+  `composer global require drush/drush "^7"`
