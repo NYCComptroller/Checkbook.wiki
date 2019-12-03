@@ -1,4 +1,4 @@
-For unauthorized users, some greenplum and solr query responses are being cached using distributed `memcached`.
+For **unauthorized** users, some `greenplum` and `solr` query responses are being cached using distributed `memcached`.
 
 To use this kind of cache yourself, check `_checkbook_dmemcache_get` and `_checkbook_dmemcache_set` functions.
 
