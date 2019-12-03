@@ -10,3 +10,4 @@ Welcome to the CheckbookNYC project wiki.  Right now, the main thing here is the
 ## Documentation
 * [Default Year Filter Value](Default-Year-Filter-Value---Drush-vset)
 * [Facets](Facets)
+* [Memcached performance optimization](Memcached-performance-optimization)
