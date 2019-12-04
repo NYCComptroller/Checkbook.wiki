@@ -6,10 +6,10 @@ The cache is disabled if `PHPUNIT_RUNNING` or user is `authorized` or `memcached
 
 To flush the cache, one of these commands can be used:
 
+1. You can flush (invalidate) all the cache in memcached. That will work best for distributed memcached (like multiple prod servers):
 `nc localhost 11211 <<< "flush_all"`
 
-OR 
-
+1. If you have just single memcached instance, like single server environment or local instance, you can just restart the service:
 `service memcached restart`
 
 Default expiration time for this cache is set to 15 hours ( 54000 seconds ) because the data does not change during the day, and cache invalidation happens after each nightly ETL.
