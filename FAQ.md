@@ -36,7 +36,7 @@ We try to keep this Frequently Asked Questions page up-to-date based on feedback
 
     Right now data is loaded via an ETL (extract->transform->load) process, documented in [Creating new Database and running ETL Job](/NYCComptroller/Checkbook/blob/develop/documentation/Creating%20new%20Database%20and%20running%20ETL%20Job.docx).
 
-    The Checkbook repository provides some [sample data](/NYCComptroller/Checkbook/tree/develop/source/database/ETL/SOURCE_DATA) to load, but note that the load process (the "TL" of "ETL") makes use of certain features of the [Greenplum database](https://greenplum.org/).  Once Checkbook is running, it does not require Greenplum; PostgreSQL will do fine.  It's just the ETL process currently requires Greenplum.  An enhancement ticket has been filed about removing this dependency: [issue #19](/NYCComptroller/Checkbook/issues/19).
+    The Checkbook repository provides some [sample data](/NYCComptroller/Checkbook/tree/develop/source/database/GREENPLUM/Checkbook/SOURCE_DATA) to load, but note that the load process (the "TL" of "ETL") makes use of certain features of the [Greenplum database](https://greenplum.org/).  Once Checkbook is running, it does not require Greenplum; PostgreSQL will do fine.  It's just the ETL process currently requires Greenplum.  An enhancement ticket has been filed about removing this dependency: [issue #19](/NYCComptroller/Checkbook/issues/19).
 
 * <a id="data-validity" title="data-validity"></a>**Which side, export or import, is responsible for validity-checking and action determination in the ETL process?**
 
