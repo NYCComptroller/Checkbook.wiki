@@ -1,12 +1,5 @@
 
 
-**IMPORTANT!! **
-
-**# Below information is deprecated. Current developer on mac is achieved via the docker management tool LANDO.**
-
-
-**IMPORTANT!! ^^^ **
-
 # Local
 ## MAC
 
